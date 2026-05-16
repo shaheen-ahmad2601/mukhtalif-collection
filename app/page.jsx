@@ -143,10 +143,10 @@ export default function Home() {
               Mukhtalif <span style={styles.logoAccent}>Collection</span>
             </div>
             <div style={styles.navLinks}>
-              <div style={styles.navLink} onClick={() => nav("shop")}>Shop</div>
-              <div style={styles.navLink} onClick={() => nav("about")}>About</div>
-              <div style={styles.navLink} onClick={() => nav("lookbook")}>Lookbook</div>
-              <div style={styles.navLink} onClick={() => nav("contact")}>Contact</div>
+              <div style={styles.navLink} onClick={() => nav("home")}>Shop</div>
+              <div style={styles.navLink}>About</div>
+              <div style={styles.navLink}>Lookbook</div>
+              <div style={styles.navLink}>Contact</div>
             </div>
             <div style={styles.navActions}>
               <input style={styles.searchInput} placeholder="Search..." value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} />
@@ -465,10 +465,10 @@ export default function Home() {
               Mukhtalif <span style={styles.logoAccent}>Collection</span>
             </div>
             <div style={styles.navLinks}>
-              <div style={styles.navLink} onClick={() => nav("shop")}>Shop</div>
-              <div style={styles.navLink} onClick={() => nav("about")}>About</div>
-              <div style={styles.navLink} onClick={() => nav("lookbook")}>Lookbook</div>
-              <div style={styles.navLink} onClick={() => nav("contact")}>Contact</div>
+              <div style={styles.navLink} onClick={() => nav("home")}>Shop</div>
+              <div style={styles.navLink}>About</div>
+              <div style={styles.navLink}>Lookbook</div>
+              <div style={styles.navLink}>Contact</div>
             </div>
             <div style={styles.navActions}>
               <input style={styles.searchInput} placeholder="Search..." value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} />
